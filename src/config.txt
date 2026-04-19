@@ -1,0 +1,8 @@
+P ../lists_xss/buffer.txt
+P ../lists_xss/function(ip).txt
+P ../lists_xss/out_of_band_xss.txt
+
+D ./output_list.txt
+
+W  
+C 
