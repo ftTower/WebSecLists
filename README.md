@@ -1,5 +1,8 @@
 # WebSecLists
 
-## [All Lists](./lists/readme)
+## [All Lists](lists/readme)
+## [All Methodology](lists/methodology)
+
+
 
 
